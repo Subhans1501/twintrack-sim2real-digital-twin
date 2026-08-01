@@ -1,0 +1,19 @@
+# Python byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.swp
+
+# Video outputs & large media (optional to ignore)
+*.mp4
+!input_*.mp4  # keeps sample input videos if desired
